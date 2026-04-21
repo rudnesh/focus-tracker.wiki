@@ -11,4 +11,4 @@ Welcome to the official wiki for the **Focus Tracker**. This tool is designed to
 * [[Getting Started]] - How to host your own version.
 * [[Project Architecture]] - How the code works.
 * [[Environment Setup]] - Setting up Ubuntu and Firebase.
-* [[Dev-Logs]] - Development logs
+* [[Dev Logs]] - Development logs
